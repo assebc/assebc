@@ -1,12 +1,8 @@
 *🇵🇹 guimarães, software enthusiastic, digital editor*
 
 <div align="center" >
-<a href="https://www.cbessa.pt/">
   <img height=180 src="https://github-activity-readme-stats.vercel.app/api?username=assebc&include_all_commits=true&count_private=true&show_icons=true&theme=dark&hide_border=true"/>
-</a>
-<a href="https://www.cbessa.pt/">
   <img src="https://github-readme-stats-assebc.vercel.app/api/top-langs/?username=assebc&layout=compact&theme=dark&hide_border=true&exclude_repo=github-readme-stats&hide=makefile,tex,jupyter%20notebook&langs_count=6"/>
-</a>
 </div>
 
 ![My GitHub Game](game.gif)
