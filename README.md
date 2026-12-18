@@ -12,6 +12,7 @@
 ## Projects
 - 🏗️🤫 Building something huge
 - 🏗️💰 Building a financial project
+- 🏃 [Mi Fitness Tracker](https://github.com/assebc/mi-fitness-tracker) Strava for Xiaomi users
 - ✖️ 📜 [Insta Direct](https://github.com/assebc/insta-direct) Stop doom scrolling on instagram
 - 🅰️ [Angular Signal Http Client](https://github.com/assebc/ng-signal-http) NPM Package to replace observable angular http client
 - 📓 [Project Management Tool](https://projects-management-frontend.onrender.com/) Hub to note down all your projects and ideas and share it across users
