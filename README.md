@@ -11,7 +11,7 @@
 
 ## Projects
 - 🏗️🤫 Building something huge
-- 🏗️💰 Building a financial project
+- 💰 [Moneyfestum](https://moneyfestum.com) Learn and manage all your money
 - 🏃 [Mi Fitness Tracker](https://github.com/assebc/mi-fitness-tracker) Strava for Xiaomi users
 - ✖️ 📜 [Insta Direct](https://github.com/assebc/insta-direct) Stop doom scrolling on instagram
 - 🅰️ [Angular Signal Http Client](https://github.com/assebc/ng-signal-http) NPM Package to replace observable angular http client
