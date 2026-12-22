@@ -10,7 +10,6 @@
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claudio-bessa/)
 
 ## Projects
-- 🏗️🤫 Building something huge
 - 💰 [Moneyfestum](https://moneyfestum.com) Learn and manage all your money
 - 🏃 [Mi Fitness Tracker](https://github.com/assebc/mi-fitness-tracker) Strava for Xiaomi users
 - ✖️ 📜 [Insta Direct](https://github.com/assebc/insta-direct) Stop doom scrolling on instagram
